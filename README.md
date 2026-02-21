@@ -1,0 +1,1 @@
+Heloow ini adalah mod minecraft pertama saya untuk testing saja, jadi di mod ini kita bisa membawa mob sapi dengan cara shift + klick kanan dengan begiku mob sapi akan bisa kita carry dengan berupa spawner :) , mod ini khusus MC Fabric versi 1.21.11 
